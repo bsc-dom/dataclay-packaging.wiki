@@ -1,14 +1,8 @@
 Welcome to dataClay Wiki 
 
-# Language limitations 
+## Resource management
 
-[Java](https://github.com/bsc-dom/dataclay-packaging/wiki/Language-limitations:-Java)
-
-[Python](https://github.com/bsc-dom/dataclay-packaging/wiki/Language-limitations:-Python)
-
-# Resource management
-
-## Memory management
+### Memory management
 [Problem specification](https://github.com/bsc-dom/dataclay-packaging/wiki/Memory-management-problem-specification)
 
 [Unlimited solution: Thread state persistence](https://github.com/bsc-dom/dataclay-packaging/wiki/Memory-management:-unlimited-solution-with-thread-state-persistence)
@@ -17,7 +11,7 @@ Welcome to dataClay Wiki
 
 [Limited and choosed solution: dataClay GC](https://github.com/bsc-dom/dataclay-packaging/wiki/Memory-management:-limited-memory-with-dataClay-GC)
 
-## Disk management
+### Disk management
 
 [Problem specification](https://github.com/bsc-dom/dataclay-packaging/wiki/Disk-management-problem-specification)
 
@@ -35,4 +29,9 @@ Welcome to dataClay Wiki
 
 [Global GC final design](https://github.com/bsc-dom/dataclay-packaging/wiki/Disk-management:-Global-GC-Final-design)
 
+## Unsupported language features
+
+[Java](https://github.com/bsc-dom/dataclay-packaging/wiki/Java-unsupported-features)
+
+[Python](https://github.com/bsc-dom/dataclay-packaging/wiki/Python-unsupported-features)
 
