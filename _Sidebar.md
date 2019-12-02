@@ -1,4 +1,4 @@
-## Resource management
+## 1. Resource management
 
 ### Memory management
 [Problem specification](https://github.com/bsc-dom/dataclay-packaging/wiki/Memory-management-problem-specification)
@@ -27,7 +27,7 @@
 
 [Global GC final design](https://github.com/bsc-dom/dataclay-packaging/wiki/Disk-management:-Global-GC-Final-design)
 
-## Unsupported language features
+## 2. Unsupported language features
 
 [Java](https://github.com/bsc-dom/dataclay-packaging/wiki/Java-unsupported-features)
 
