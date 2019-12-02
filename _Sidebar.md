@@ -29,6 +29,6 @@
 
 ## Unsupported language features
 
-[Java](https://github.com/bsc-dom/dataclay-packaging/wiki/Language-limitations:-Java)
+[Java](https://github.com/bsc-dom/dataclay-packaging/wiki/Java-unsupported-features)
 
-[Python](https://github.com/bsc-dom/dataclay-packaging/wiki/Language-limitations:-Python)
+[Python](https://github.com/bsc-dom/dataclay-packaging/wiki/Python-unsupported-features)
