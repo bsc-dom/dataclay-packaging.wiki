@@ -1,3 +1,7 @@
+## 0. Developer guide
+
+[Developer guide](https://github.com/bsc-dom/dataclay-packaging/wiki/dataClay's-developer-guide)
+
 ## 1. Resource management
 
 ### Memory management
