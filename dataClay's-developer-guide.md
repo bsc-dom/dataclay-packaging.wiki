@@ -16,7 +16,10 @@ git remote add upstream git@github.com:bsc-dom/dataclay-packaging.git
 Now, follow the workflow to develop dataClay (skip sections you are not developing like javaclay or pyclay) but do not skip dataclay-packaging development (submodules must be updated)
 
 # Develop `javaclay` code
-1. Go to `dataclay-packaging/logicmodule/javaclay` directory
+1. Go to `dataclay-packaging/logicmodule/javaclay` directory and switch to `develop` branch first 
+```
+git checkout origin/develop 
+```
 2. Create a new branch. The name of the branch should start with: 
     - `feature/*` : if you are developing a new feature 
     - `bugfix/*` : if you are fixing a bug 
@@ -34,7 +37,10 @@ git branch -b feature/my_new_feature
 6. Once merged into `develop` branch, a `cron` job will publish an `SNAPSHOT` of `javaclay` into Maven central repository. Remember that to appear in the public central maven repository it needs some time but you can check it in [https://oss.sonatype.org/](https://oss.sonatype.org/) repository
 
 # Develop `pyclay` code
-1. Go to `dataclay-packaging/dspython/pyclay` directory
+1. Go to `dataclay-packaging/dspython/pyclay` directory and switch to `develop` branch first 
+```
+git checkout origin/develop 
+```
 2. Create a new branch. The name of the branch should start with: 
     - `feature/*` : if you are developing a new feature 
     - `bugfix/*` : if you are fixing a bug 
@@ -57,7 +63,10 @@ git branch -b feature/my_new_feature
 
 This step is needed to update submodule references. **This must be done after the PR is accepted and merged into develop**
 
-1. Go to `dataclay-packaging/` directory
+1. Go to `dataclay-packaging/` directory and switch to `develop` branch first 
+```
+git checkout origin/develop 
+```
 2. Create a new branch. The name of the branch should start with: 
     - `feature/*` : if you are developing a new feature 
     - `bugfix/*` : if you are fixing a bug 
