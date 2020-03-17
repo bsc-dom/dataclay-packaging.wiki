@@ -16,10 +16,7 @@ git remote add upstream git@github.com:bsc-dom/dataclay-packaging.git
 Now, follow the workflow to develop dataClay (skip sections you are not developing like javaclay or pyclay)
 
 # Develop `javaclay` code
-1. Go to `dataclay-packaging/logicmodule/javaclay` directory and switch to `develop` branch first 
-```
-git checkout origin/develop 
-```
+1. Go to `dataclay-packaging/logicmodule/javaclay` directory
 2. Create a new branch. The name of the branch should start with: 
     - `feature/*` : if you are developing a new feature 
     - `bugfix/*` : if you are fixing a bug 
@@ -38,10 +35,7 @@ git branch -b feature/my_new_feature
 7. `dataclay-packaging` nightly build will update submodules in `develop` branch and release your changes into `DockerHub` if functional tests passes.
 
 # Develop `pyclay` code
-1. Go to `dataclay-packaging/dspython/pyclay` directory and switch to `develop` branch first 
-```
-git checkout origin/develop 
-```
+1. Go to `dataclay-packaging/dspython/pyclay` directory
 2. Create a new branch. The name of the branch should start with: 
     - `feature/*` : if you are developing a new feature 
     - `bugfix/*` : if you are fixing a bug 
@@ -65,10 +59,7 @@ git branch -b feature/my_new_feature
 
 This step is needed to update submodule references. **This must be done after the PR is accepted and merged into develop**
 
-1. Go to `dataclay-packaging/` directory and switch to `develop` branch first 
-```
-git checkout origin/develop 
-```
+1. Go to `dataclay-packaging/` directory
 2. Create a new branch. The name of the branch should start with: 
     - `feature/*` : if you are developing a new feature 
     - `bugfix/*` : if you are fixing a bug 
