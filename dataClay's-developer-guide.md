@@ -29,9 +29,9 @@ git branch -b feature/my_new_feature
      - From your branch to `develop` branch. Note that you cannot create a PR to `master` 
      - Assign a reviewer 
      - Assign your PR to `dataClay` project 
-     - Add a reference to the GitHub issue being solved.Simply reference the issue in your commit message using any of the supported keywords: close, closes, closed, fix, fixes, fixed, resolve, resolves, resolved. For example: `this commit fixes #116`
-5. `Travis` will automatically run all `unitary tests` for your PR. If it fails, you'll receive and e-mail notification and the PR will not be accepted. Note that if your branch name does not follow naming conventions `Travis` build will fail and you will have to move to another branch. You can check builds on travis here: [https://travis-ci.org/](https://travis-ci.org/)
-6. Once merged into `develop` branch, a `cron` job will publish an `SNAPSHOT` of `javaclay` into Maven central repository. Remember that to appear in the public central maven repository it needs some time but you can check it in [https://oss.sonatype.org/](https://oss.sonatype.org/) repository
+     - Add a reference to the GitHub issue being solved. Simply reference the issue in your commit message using any of the supported keywords: close, closes, closed, fix, fixes, fixed, resolve, resolves, resolved. For example: `this commit fixes #116`
+5. `Travis` will automatically run all `unit tests` for your PR. If it fails, you'll receive an e-mail notification and the PR will not be accepted. Note that if your branch name does not follow naming conventions `Travis` build will fail and you will have to move to another branch. You can check builds on Travis here: [https://travis-ci.org/](https://travis-ci.org/)
+6. Once merged into `develop` branch, a `cron` job will publish a `SNAPSHOT` of `javaclay` into Maven central repository. Remember that to appear in the public central maven repository it needs some time but you can check it in [https://oss.sonatype.org/](https://oss.sonatype.org/) repository
 7. `dataclay-packaging` nightly build will update submodules in `develop` branch and release your changes into `DockerHub` if functional tests passes.
 
 # Develop `pyclay` code
@@ -48,8 +48,8 @@ git branch -b feature/my_new_feature
      - From your branch to `develop` branch. Note that you cannot create a PR to `master` 
      - Assign a reviewer 
      - Assign your PR to `dataClay` project 
-     - Add a reference to the GitHub issue being solved.Simply reference the issue in your commit message using any of the supported keywords: close, closes, closed, fix, fixes, fixed, resolve, resolves, resolved. For example: `this commit fixes #116`
-5. `Travis` will automatically run all `unitary tests` for your PR. If it fails, you'll receive and e-mail notification and the PR will not be accepted. Note that if your branch name does not follow naming conventions `Travis` build will fail and you will have to move to another branch. You can check builds on travis here: [https://travis-ci.org/](https://travis-ci.org/)
+     - Add a reference to the GitHub issue being solved. Simply reference the issue in your commit message using any of the supported keywords: close, closes, closed, fix, fixes, fixed, resolve, resolves, resolved. For example: `this commit fixes #116`
+5. `Travis` will automatically run all `unit tests` for your PR. If it fails, you'll receive an e-mail notification and the PR will not be accepted. Note that if your branch name does not follow naming conventions `Travis` build will fail and you will have to move to another branch. You can check builds on Travis here: [https://travis-ci.org/](https://travis-ci.org/)
 6. Once merged into `develop` branch, a `cron` job will publish an development version of `pyclay` into [https://test.pypi.org/project/dataClay/](https://test.pypi.org/project/dataClay/) repository. 
 7. `dataclay-packaging` nightly build will update submodules in `develop` branch and release your changes into `DockerHub` if functional tests passes.
 
@@ -73,7 +73,7 @@ git branch -b feature/my_new_feature
      - Assign a reviewer 
      - Assign your PR to `dataClay` project 
      - Add a reference to the GitHub issue being solved. Simply reference the issue in your commit message using any of the supported keywords: close, closes, closed, fix, fixes, fixed, resolve, resolves, resolved. For example: `this commit fixes #116`
-5. `Travis` will automatically run all checks for your PR. If it fails, you'll receive and e-mail notification and the PR will not be accepted. Note that if your branch name does not follow naming conventions `Travis` build will fail and you will have to move to another branch. You can check builds on travis here: [https://travis-ci.org/](https://travis-ci.org/)
+5. `Travis` will automatically run all checks for your PR. If it fails, you'll receive an e-mail notification and the PR will not be accepted. Note that if your branch name does not follow naming conventions `Travis` build will fail and you will have to move to another branch. You can check builds on Travis here: [https://travis-ci.org/](https://travis-ci.org/)
 6. Once merged into `develop` branch, a `cron` job will publish an development version of `dataclay` into DockerHub if functional tests passes.
 
 # Functional testing 
